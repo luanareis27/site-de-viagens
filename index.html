@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Agência de Viagens</title>
+  <style>
+    html {
+      scroll-behavior: smooth; /* rolagem suave */
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background: #f4f4f7; /* fundo sofisticado */
+      color: #333;
+    }
+
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.4)),
+        url("https://images.unsplash.com/photo-1507525428034-b723cf961d3e") center/cover no-repeat;
+      color: white;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 3rem;
+      margin: 0;
+    }
+
+    header p {
+      font-size: 1.2rem;
+    }
+
+    nav {
+      background: #1E3A5F;
+      display: flex;
+      justify-content: center;
+      padding: 10px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      color: #FF9A00;
+    }
+
+    section {
+      padding: 40px 20px;
+      text-align: center;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      color: #1E3A5F;
+    }
+
+    .sobre, .servicos, .depoimentos, .contato {
+      max-width: 1000px;
+      margin: auto;
+    }
+
+    .viagens {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .card {
+      background: white;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      overflow: hidden;
+      width: 300px;
+      transition: transform 0.3s ease;
+    }
+
+    .card:hover {
+      transform: translateY(-5px);
+    }
+
+    .card img {
+      width: 100%;
+      height: 200px;
+      object-fit: cover;
+    }
+
+    .card-content {
+      padding: 15px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: #FF9A00;
+      color: #fff;                 
+      padding: 8px 16px;           
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;             
+      font-weight: bold;
+      transition: background 0.3s ease;
+      text-decoration: none;       
+    }
+
+    .btn:hover {
+      background: #e68900;         
+    }
+
+    .servicos-lista {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .servico {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 280px;
+    }
+
+    .depoimentos-lista {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+
+    .depoimento {
+      background: white;
+      padding: 20px;
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      width: 280px;
+    }
+
+    .depoimento img {
+      width: 80px;
+      height: 80px;
+      border-radius: 50%;
+      object-fit: cover;
+      margin-bottom: 10px;
+    }
+
+    form {
+      max-width: 500px;
+      margin: auto;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+
+    input, textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+    }
+
+    footer {
+      background: #1E3A5F;
+      color: white;
+      padding: 20px;
+      text-align: center;
+    }
+
+    .btn-footer {
+      background: #FF9A00;
+      color: white;
+      padding: 8px 16px;
+      border: none;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 14px;
+      font-weight: bold;
+      transition: background 0.3s ease;
+      text-decoration: none;
+    }
+
+    .btn-footer:hover {
+      background: #e68900;
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header id="topo">
+    <h1>Explore o Mundo com a Gente</h1>
+    <p>As melhores experiências de viagem estão aqui</p>
+  </header>
+
+  <!-- Menu -->
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#viagens">Viagens</a>
+    <a href="#servicos">Serviços</a>
+    <a href="#depoimentos">Depoimentos</a>
+    <a href="#contato">Contato</a>
+  </nav>
+
+  <!-- Sobre -->
+  <section id="sobre" class="sobre">
+    <h2>Sobre Nós</h2>
+    <p>Somos apaixonados por criar memórias inesquecíveis através de viagens. Planejamos cada detalhe para você aproveitar ao máximo sua experiência.</p>
+  </section>
+
+  <!-- Viagens -->
+  <section id="viagens">
+    <h2>Destinos Populares</h2>
+    <div class="viagens">
+      <div class="card">
+        <img src="https://www.segueviagem.com.br/wp-content/uploads/2019/11/11-paris-1-1024x683.jpg" alt="Paris">
+        <div class="card-content">
+          <h3>Paris</h3>
+          <p>A cidade luz espera por você!</p>
+          <a href="#contato" class="btn">Reservar</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://melhoresmomentosdavida.com/wp-content/uploads/2022/11/o-que-fazer-em-Tokyo-41.jpg" alt="Tokyo">
+        <div class="card-content">
+          <h3>Tóquio</h3>
+          <p>Tradição e modernidade em um só lugar.</p>
+          <a href="#contato" class="btn">Reservar</a>
+        </div>
+      </div>
+      <div class="card">
+        <img src="https://blog.paineirascorcovado.com.br/wp-content/uploads/2025/04/Cristo-Redentor-Por-do-sol-scaled.jpg" alt="Rio de Janeiro">
+        <div class="card-content">
+          <h3>Rio de Janeiro</h3>
+          <p>A cidade maravilhosa te espera!</p>
+          <a href="#contato" class="btn">Reservar</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços -->
+  <section id="servicos" class="servicos">
+    <h2>Nossos Serviços</h2>
+    <div class="servicos-lista">
+      <div class="servico">
+        <h3>Pacotes Personalizados</h3>
+        <p>Viagens feitas sob medida para você.</p>
+      </div>
+      <div class="servico">
+        <h3>Consultoria de Viagem</h3>
+        <p>Planejamento completo para sua tranquilidade.</p>
+      </div>
+      <div class="servico">
+        <h3>Suporte 24h</h3>
+        <p>Estamos com você em todos os momentos.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Depoimentos -->
+  <section id="depoimentos" class="depoimentos">
+    <h2>O que dizem nossos clientes</h2>
+    <div class="depoimentos-lista">
+      <div class="depoimento">
+        <img src="https://static.vecteezy.com/ti/fotos-gratis/t1/5394219-mulher-bonita-sorrindo-em-fundo-urbano-foto.jpg" alt="Renata Vasconcelos">
+        <p>"Uma experiência incrível! Tudo muito bem organizado."</p>
+        <strong>- Renata Vasconcelos</strong>
+      </div>
+      <div class="depoimento">
+        <img src="https://img.freepik.com/fotos-gratis/fechar-o-retrato-do-jovem-sorridente-bonito-em-t-shirt-branca-na-natureza-ao-ar-livre-embacada_176420-6305.jpg?semt=ais_hybrid&w=740&q=80" alt="João Pedro">
+        <p>"Sem dúvidas, a melhor agência de viagens que já conheci."</p>
+        <strong>- João Pedro</strong>
+      </div>
+      <div class="depoimento">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS019jHGCQ4kvMPVLmaDsY43nKoTO1-HPbrBA&s" alt="Gata Mimê">
+        <p>"Atendimento maravilhoso e destinos perfeitos. Recomendo muito!"</p>
+        <strong>- Gata Mimê</strong>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contato -->
+  <section id="contato" class="contato">
+    <h2>Fale Conosco</h2>
+    <form>
+      <input type="text" placeholder="Seu nome" required>
+      <input type="email" placeholder="Seu email" required>
+      <textarea rows="5" placeholder="Sua mensagem"></textarea>
+      <button type="submit" class="btn">Enviar</button>
+    </form>
+  </section>
+
+  <!-- Rodapé -->
+  <footer>
+    <p>&copy; 2025 Agência de Viagens. Todos os direitos reservados.</p>
+    <a href="#topo" class="btn-footer">Voltar ao topo</a>
+  </footer>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
